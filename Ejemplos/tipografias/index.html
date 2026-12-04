@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Permite adaptar la página a dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejemplo de tipografías en CSS</title>
+
+    <!-- ========================================= -->
+    <!-- OPCIÓN 1: IMPORTAR DESDE GOOGLE FONTS      -->
+    <!-- ========================================= -->
+
+    <!--
+        Preconexión con los servidores de Google Fonts.
+        Permite iniciar antes la conexión para cargar las fuentes.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!--
+        Solicitamos la familia Roboto en dos grosores:
+        400 = normal
+        700 = negrita
+
+        El navegador descargará los archivos necesarios
+        desde los servidores de Google.
+    -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Nuestra hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Trabajando con tipografías en CSS</h1>
+        <p>Comparación de diferentes formas de utilizar fuentes en una web.</p>
+    </header>
+
+    <main>
+
+        <!-- ========================================= -->
+        <!-- APARTADO 1: FUENTES DEL SISTEMA OPERATIVO -->
+        <!-- ========================================= -->
+
+        <section class="fuente-sistema">
+
+            <h2>1. Fuentes del sistema operativo</h2>
+
+            <p>
+                Este texto utiliza una fuente que el navegador encuentra
+                entre las disponibles en el sistema operativo.
+            </p>
+
+            <p>
+                No necesitamos descargar ningún archivo ni conectarnos
+                a un repositorio externo.
+            </p>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- APARTADO 2: GOOGLE FONTS                   -->
+        <!-- ========================================= -->
+
+        <section class="fuente-google">
+
+            <h2>2. Fuentes importadas desde Google Fonts</h2>
+
+            <p>
+                Este texto utiliza Roboto, una tipografía obtenida
+                desde el repositorio Google Fonts.
+            </p>
+
+            <p>
+                El navegador descarga la fuente cuando carga la página,
+                siempre que no esté ya disponible en su caché.
+            </p>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- APARTADO 3: FUENTES DESCARGADAS            -->
+        <!-- ========================================= -->
+
+        <section class="fuente-local">
+
+            <h2>3. Fuentes descargadas e incorporadas al proyecto</h2>
+
+            <p>
+                Este texto utiliza una fuente cuyos archivos están
+                almacenados en la propia carpeta del proyecto.
+            </p>
+
+            <p>
+                No necesitamos solicitar la tipografía a Google Fonts
+                cuando el usuario visita la página.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Diseño de Interfaces Web - 2º DAW</p>
+    </footer>
+
+</body>
+</html>

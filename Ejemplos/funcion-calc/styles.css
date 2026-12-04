@@ -1,0 +1,15 @@
+.productos {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta {
+    width: calc((100% - 40px) / 3);
+    min-width: fit-content;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid #999;
+    background-color: #eee;
+}

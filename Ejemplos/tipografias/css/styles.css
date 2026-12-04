@@ -1,0 +1,155 @@
+/* ========================================= */
+/* ESTILOS GENERALES                         */
+/* ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Propiedades tipográficas
+
+    font-family: Define la familia tipográfica
+    
+    font-size: Establece el tamaño
+    
+    font-weight: Establece grosor
+    
+    line-height: Estable la altura de línea
+
+    @font-face: Registra una fuente externa o local para utilizarla en CSS
+
+*/
+
+
+/* ========================================= */
+/* 1. FUENTES DEL SISTEMA OPERATIVO          */
+/* ========================================= */
+
+.fuente-sistema {
+
+    /*
+       system-ui utiliza la tipografía de interfaz
+       predeterminada del sistema operativo.
+
+       La apariencia puede cambiar entre Windows,
+       Linux, macOS, Android, etc.
+
+       sans-serif es la alternativa genérica.
+    */
+
+    font-family: system-ui, sans-serif;
+}
+
+
+/* ========================================= */
+/* 2. FUENTES IMPORTADAS DE GOOGLE FONTS     */
+/* ========================================= */
+
+.fuente-google {
+
+    /*
+       Roboto se ha solicitado en el HTML mediante
+       un enlace a Google Fonts.
+
+       Si no se puede cargar, el navegador utilizará
+       Arial y, como última alternativa, sans-serif.
+    */
+
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+
+/* ========================================= */
+/* 3. FUENTES DESCARGADAS EN EL PROYECTO      */
+/* ========================================= */
+
+/*
+   @font-face permite registrar una fuente propia
+   para poder utilizarla posteriormente en CSS.
+
+   font-family:
+       Nombre que nosotros asignamos a la fuente.
+       No tiene por qué coincidir con el nombre
+       del archivo.
+
+   src:
+       Ruta donde se encuentra el archivo de fuente.
+
+   font-weight:
+       Grosor al que corresponde este archivo.
+
+    font-display: auto | block | swap | fallback | optional
+        Cómo se muestra el texto mientras de carga o descarg una fuente personalizada
+*/
+
+@font-face {
+    font-family: "RobotoLocal";
+
+    /* Ruta relativa desde estilos.css */
+    src: url("../fonts/Roboto-Regular.woff2") format("woff2");
+
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Registramos también la variante en negrita */
+
+@font-face {
+    font-family: "RobotoLocal";
+
+    src: url("../fonts/Roboto-Bold.woff2") format("woff2");
+
+    font-weight: 700;
+    font-style: bold;
+    font-display: swap;
+}
+
+
+/* Aplicamos la familia que acabamos de registrar */
+
+.fuente-local {
+    font-family: "RobotoLocal", Arial, sans-serif;
+}
+
+
+/* ========================================= */
+/* ESTILOS DE LOS TÍTULOS                    */
+/* ========================================= */
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+/* Todos los párrafos tendrán un tamaño de 16px */
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
