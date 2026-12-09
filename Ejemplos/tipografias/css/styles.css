@@ -32,10 +32,14 @@ h1 {
 /* Propiedades tipográficas
 
     font-family: Define la familia tipográfica
+
+    font-style: Estable el estilo de la funte (normal| italic | oblique)
+
+    font-variant: Convierte a mayúsculas manteniendo todas las letras en un tamaño inferior a la primera
     
     font-size: Establece el tamaño
     
-    font-weight: Establece grosor
+    font-weight: Establece grosor (normal=400, Bold=700)
     
     line-height: Estable la altura de línea
 
@@ -102,9 +106,10 @@ h1 {
        Grosor al que corresponde este archivo.
 
     font-display: auto | block | swap | fallback | optional
-        Cómo se muestra el texto mientras de carga o descarg una fuente personalizada
+        Cómo se muestra el texto mientras de carga o descarga una fuente personalizada
 */
 
+/* Registramos la variante normal */
 @font-face {
     font-family: "RobotoLocal";
 
@@ -117,25 +122,43 @@ h1 {
 }
 
 
-/* Registramos también la variante en negrita */
-
+/* Registramos la variante en negrita */
 @font-face {
     font-family: "RobotoLocal";
 
     src: url("../fonts/Roboto-Bold.woff2") format("woff2");
 
     font-weight: 700;
-    font-style: bold;
+    font-style: normal;
     font-display: swap;
 }
 
+/* Registramos la variante negrita y cursiva */
+
+@font-face {
+    font-family: "RobotoLocal";
+    src: url(../fonts/Roboto-BoldItalic.woff2) format("woff2");
+
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Registramos la variante variable */
+@font-face {
+    font-family: "RobotoLocalVar";
+    src: url(../fonts/Roboto-VariableFont_wdth\,wght.woff2) format("woff2");
+
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
 
 /* Aplicamos la familia que acabamos de registrar */
 
 .fuente-local {
-    font-family: "RobotoLocal", Arial, sans-serif;
+    font-family: "RobotoLocalVar", Arial, sans-serif;
 }
-
 
 /* ========================================= */
 /* ESTILOS DE LOS TÍTULOS                    */
@@ -143,7 +166,8 @@ h1 {
 
 h2 {
     font-size: 24px;
-    font-weight: 700;
+    font-weight: bold;
+    font-style: normal;
     margin-top: 0;
 }
 
