@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos personales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+
+    <main class="contenedor">
+        <header>
+            <h1>Reserva de curso</h1>
+            <p>Completa el formulario para reservar tu plaza.</p>
+        </header>
+
+        <form action="#" method="post">
+
+            <!-- ===     DATOS PERSONALES     === -->
+
+            <fieldset>
+                <legend>Datos personales</legend>
+                <!-- Input text -->
+                <div class="fila">
+                    <div class="campo">
+                        <label for="nombre">Nombre:</label>
+                        <input 
+                            type="text"
+                            id="nombre" 
+                            name="nombre" 
+                            placeholder="Introduce tu nombre"
+                            required
+                            minlength="2">
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Apellidos:</label>
+                        <input 
+                            type="text" 
+                            id="apellidos"
+                            name="apellidos"
+                            placeholder="Introduce tus apellidos"
+                            required>
+                    </div>
+                </div>
+
+                <!-- Input email -->
+                <div class="fila">
+                    <div class="campo">
+                        <label for="email">Correo electrónico:</label>
+                        <input 
+                            type="text" 
+                            id="email"
+                            name="mail"
+                            placeholder="nombre@ejemplo.com"
+                            required>
+                    </div>
+
+                    <!-- Input tel-->
+                    <div class="campo">
+                        <label for="telefono">Teléfono:</label>
+                        <input 
+                            type="text" 
+                            id="telefono"
+                            name="telefono"
+                            placeholder="123456789"
+                            pattern="[0-9]{9}"
+                            title="Introduce 9 cifras">
+                    </div>
+                </div>
+
+                <!-- Input date -->
+                <div class="campo">
+                    <label for="fecha">Fecha de nacimiento:</label>
+                    <input 
+                        type="date" 
+                        id="fecha"
+                        name="fecha">
+                </div>
+            </fieldset>
+
+            <!-- ===     SELECCIÓN DEL CURSO     === -->
+
+             <fieldset>
+                <legend>Seleción del curso</legend>
+                <!-- Select -->
+                 <div class="campo">
+                    <label for="curso">Curso:</label>
+                    <select name="curso" id="curso" required>
+                        <option value="">Selecciona un curso</option>
+                        <option value="html">HTML Y CSS</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="php">PHP y bases de datos</option>
+                    </select>
+                </div>
+
+                <!-- Radio button -->
+                <div class="campo">
+                    <p class="titulo-campo">Modalidad:</p>
+                    <div class="opciones">
+
+                        <div class="opcion">
+                            <input 
+                                type="radio" 
+                                id="presencial"
+                                name="modalidad" 
+                                value="presncial"
+                                required>
+                            <label for="presencial">Presencial</label>
+                        </div>
+
+                        <div class="opcion">
+                            <input 
+                                type="radio"
+                                id="distancia"
+                                name="modalidad"
+                                value="distancia">
+                            <label for="distancia">Distancia</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Checkbox -->
+                <div class="campo">
+                    <p class="titulo-campo">Servicios adicionales:</p>
+                    <div class="opciones">
+                        
+                        <div class="opcion">
+                            <input
+                                type="checkbox"
+                                id="material"
+                                name="servicios[]"
+                                value="material">
+                        <label for="material">Material didáctico</label>
+                        </div>
+
+                        <div class="opcion">
+                            <input
+                                type="checkbox"
+                                id="certificado"
+                                name="servicios[]"
+                                value="certificado">
+                        <label for="certificado">Certificado</label>
+                        </div>
+                        
+                        <div class="opcion">
+                            <input
+                                type="checkbox"
+                                id="tutoria"
+                                name="servicios[]"
+                                value="tutoria">
+                        <label for="tutoria">Tutoría</label>
+                        </div>
+
+                        
+                        
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- ===     INFORMACIÓN ADICIONAL     === -->
+
+            <fieldset>
+                <legend>Información adicional</legend>
+
+                <!-- Input number -->
+                <div class="campo">
+                    <label for="personal">Número de asistentes:</label>
+                    <input 
+                        type="number" 
+                        name="personas" 
+                        id="personas"
+                        min="1"
+                        max="5"
+                        value="1">
+                </div>
+
+                <!-- Input range -->
+                 <div class="campo">
+                    <label for="nivel">Nivel de conocimientos:</label>
+                    <input 
+                        type="range"
+                        id="nivel" 
+                        name="nivel"
+                        min="0"
+                        max="10"
+                        value="5">
+                 </div>
+
+                  <!-- Input range -->
+                 <div class="campo">
+                    <label for="color">Color preferido:</label>
+                    <input 
+                        type="color"
+                        id="color" 
+                        name="color"
+                        value="#2563eb">
+                 </div>
+
+                 <!-- Input url -->
+                  <div class="campo">
+                    <label for="portfolio">Página web o portfolio:</label>
+                    <input 
+                        type="url" 
+                        name="portfolio" 
+                        id="portfolio" 
+                        placeholder="https://ejemplo.com">
+                  </div>
+
+                  <!-- Textarea -->
+                  <div class="campo">
+                    <label for="comentarios">Comentarios:</label>
+                    <textarea
+                        id="comentarios" 
+                        name="comentarios"  
+                        rows="4" 
+                        placeholder="Escribe aquí tus comentarios">
+                    </textarea>
+                  </div>
+
+                  <!-- Input file -->
+                   <div class="campo">
+                    <label for="archivo">Adjuntar documentación</label>
+                    <input 
+                        type="file" 
+                        name="archivo" 
+                        id="archivo"
+                        accept=".pdf," .doc,=".docx=">
+                   </div>
+            </fieldset>
+
+            <!-- ===     CONFIRMACIÓN     === -->
+
+            <div class="confirmacion">
+                <input 
+                    type="checkbox"
+                    id="privacidad" 
+                    name="privacidad"
+                    required>
+                <label for="privacidad">Acepto política de privacidad.</label>
+            </div>
+
+            <!-- ===     BOTONES     === -->
+
+            <div class="botones">
+                <button type="reset">Limpiar</button>
+                <button type="submit">Reservar plaza</button>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
