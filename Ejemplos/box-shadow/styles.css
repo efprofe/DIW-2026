@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(246, 199, 139);
+}
+
+/* La propiedad box-shadow puede tomar entre 2 y 6 valores */
+
+
+/* offset-x | offset-y | blur-radius | spread-radius | color */
+
+/*
+ - inset
+ - offset-x: Desplazamiento horizontal
+ - offset-y: Desplazamiento vertical
+ - blur-radius: Radio de desenfoque (difuminado)
+ - spread-radius: Extensión: distancia a partir de la cual empieza el desenfoque
+ - color
+
+*/
+.shadow-container span {
+    background-color: rgb(232, 211, 187);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.shadow-container {
+    width: fit-content;
+    padding: 1em 1.5em;
+    font-weight: 600;
+    font-size: 40px;
+    color: rgb(163, 88, 44);
+    background-color: bisque;
+    margin: 50px auto;
+
+
+    border-radius: 20px;
+
+    box-shadow: 20px 20px;
+
+    box-shadow: 20px 20px 20px;
+
+    box-shadow: 20px 20px 20px 10px rgba(0, 0, 0, 0.5);
+
+    box-shadow: inset 0px 0px 20px 10px rgba(0, 0, 0, 0.5);
+
+    /* Podemos utilizar varias sombras */
+    box-shadow: 20px 20px  rgba(0, 0, 0, 0.5),
+                30px 30px  rgba(201, 147, 97, 0.5);
+}
